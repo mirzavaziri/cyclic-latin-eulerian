@@ -1,7 +1,6 @@
 \documentclass[11pt,a4paper]{amsart}
 \usepackage{titlesec}
 
-% Format \section: \bfseries makes it bold
 \titleformat{\section}
   {\normalfont\Large\bfseries} % Format: Normal font, Large size, Bold
   {\thesection}                 % Label (e.g., 1, 2, 3)
@@ -33,28 +32,22 @@
 \newtheorem{remark}[theorem]{Remark}
 \newtheorem{question}[theorem]{Open Problem}
 \newtheorem{problem}[theorem]{Open Problem}
-% --- Number Systems & Sets ---
 \newcommand{\N}{\mathbb{N}}
 \newcommand{\Z}{\mathbb{Z}}
 
-% --- Combinatorial Families ---
 \newcommand{\Sn}{S_n}
 \newcommand{\Ln}{\mathcal{L}_n}
 \newcommand{\T}{\mathcal{T}}
 
-% --- Operators & Text Macros ---
 \newcommand{\per}{\operatorname{per}}
 \newcommand{\asc}{\operatorname{asc}}
 \newcommand{\cyc}{\mathrm{cyc}}
 \newcommand{\supp}{\operatorname{supp}}
 \newcommand{\wt}{\operatorname{wt}}
 
-% --- Formatting & Symbols ---
 \newcommand{\1}{\mathbf{1}}
 \newcommand{\dd}{\,\mathrm{d}}
 
-% --- Eulerian & Latin Eulerian Brackets ---
-% Usage: \EN{n \atop k}, \LE{n \atop \bm{k}}, \LEc{n \atop \bm{k}}
 \newcommand{\EN}[1]{\left\langle #1 \right\rangle}
 \newcommand{\LE}[1]{\left\langle\!\!\left\langle #1 \right\rangle\!\!\right\rangle}
 \newcommand{\LEc}[1]{\left\langle\!\!\left\langle #1 \right\rangle\!\!\right\rangle_c}
@@ -172,8 +165,6 @@ T_n^c(m)
 D_n(\bm m).
 \end{equation}
 \end{definition}
-%Proposition~4.5 of \cite{LEN} provides the decisive bridge connecting Latin column ascents to Hamiltonian paths on the directed Cayley graph $\vec{\mathcal{C}}_n$. Consequently, our inventory $D_n(\bm{m})$ emerges as a rigorous enumerative refinement of the Buratti--Horak--Rosa (BHR) prescribed-edge-length problem \cite{HorakRosa2009, PasottiPellegrini2014, OllisPasottiPellegriniSchmitt2021}, a famously open conjecture computationally verified only up to $n \le 37$ \cite{McKayPeters2022, OEIS}. Furthermore, this framework naturally recovers classical group sequencings \cite{Gordon1961, Ollis2002, Gilbert1965, OEIS} in the extreme case where every nonzero difference appears exactly once. Finally, geometrically embedding the profile vector $\bm{M}_\pi$ recovers the directed cyclic inventory polytopes recently linked to the circulant Traveling Salesperson Problem (TSP) \cite{Gutekunst2025}.
-%%%%%%%%%%%%%%%%%%%
 
 \section{Basic Properties and Connection to the Buratti--Horak--Rosa (BHR) Conjecture}\label{sec:cyclic-basic-properties}
 We establish the fundamental symmetry, divisibility, and total mass identities for the cyclic total-ascent distribution and difference inventory.
@@ -253,10 +244,6 @@ Setting $e_j := n - 1 - \delta_j \ge 0$, the total ascent statistic can be writt
 Applying the reversal symmetry of Proposition~\ref{prop:cyclic-symmetry-divisibility} directly completes the upper boundary evaluations.
 \end{proof}
 
-
-
-
-
 \begin{proposition}
 \label{prop:cyclic-mass}
 For every integer $n \ge 1$, the inventory and generating polynomials satisfy
@@ -318,14 +305,10 @@ Assume $\bm{m}$ is realized by some permutation $\pi \in S_n$.
 \begin{remark}\label{remark:obstructions-provenance}
 The divisibility, subgroup, and coset restrictions presented in Proposition ~\ref{prop:realizability-obstructions} are directed analogues of established necessary conditions in the Hamiltonian-path literature. Specifically, the basic divisor bounds correspond to condition~(1.1) in Ollis et al.~\cite{OllisPasottiPellegriniSchmitt2021}, while the greatest common divisor and multiplicity constraints adapt the two-length realization results of Horak and Rosa~\cite[Theorem~4.1]{HorakRosa2009}. We claim no originality regarding these underlying group-theoretic obstructions; rather, our contribution lies in their systematic translation into explicit constraints on individual directed inventory vectors $D_n(\mathbf{m})$.
 \end{remark}
-%The coset transition bound established above serves as the natural directed refinement of the foundational divisibility condition in the Buratti--Horak--Rosa (BHR) problem. Proposition ~\ref{prop:cyclic-symmetry} gives classical necessary conditions in a new directed-inventory formulation. In the classical undirected theory, where edge lengths are folded via $\min\{\delta, n-\delta\}$, the BHR conjecture posits that these divisor inequalities are not merely necessary, but actually \emph{sufficient} for the existence of a Hamiltonian path. The broader theoretical landscape of this conjecture, alongside its computational verification up through $n=37$, is well documented by \cite{HorakRosa2009,PasottiPellegrini2014,OllisPasottiPellegriniSchmitt2021,McKayPeters2022} and \href{https://oeis.org/A352568}{OEIS~A352568}.
-
 
 \begin{remark}\label{rem:extra-sym}
 The full Latin Eulerian numbers $\LE{n\atop\mathbf k}$ are invariant under all permutations of $\mathbf k$ \cite[Prop.~2.5]{LEN}, because the columns of a Latin square can be permuted freely. A general column permutation destroys the defining structure of $L_\pi$, and the cyclic numbers are indeed not invariant: $\LE{4\atop1,1,2,2}_c=2$, while $\LE{4\atop1,2,1,2}_c=0$. (An earlier version of this paper suggested full invariance on the basis of small tables.) We determine the exact symmetry group in Corollary~\ref{cor:dihedral}: it is the dihedral group of order $2n$. Table~\ref{tab:cyclic-compare} compares the two arrays. There $\LE{n\atop\mathbf k}_c$ is evaluated at the arrangement of the multiset shown.
 \end{remark}
-
-
 
 \begin{table}[h]
 \centering
@@ -368,9 +351,6 @@ Consequently, $D_n(\mathbf{m}) = \#\{\pi \in S_n : M_\pi = \mathbf{m}\}$ equals 
 \begin{proof}
 Because $\pi \in S_n$ visits every vertex of $\mathbb{Z}_n$ uniquely, $(\pi_1, \dots, \pi_n)$ specifies a Hamiltonian ordering of $V(\mathcal{D}_n)$. Each consecutive pair $(\pi_j, \pi_{j+1})$ forms a valid arc with label $\delta_j = [\pi_{j+1} - \pi_j]_n \in \{1, \ldots, n-1\}$, so $M_\pi(\delta)$ precisely counts arcs of label $\delta$. Conversely, any directed Hamiltonian path $v_1 \longrightarrow \cdots \longrightarrow v_n$ in $\mathcal{D}_n$ corresponds to a unique permutation $\pi = (v_1, \ldots, v_n) \in S_n$ with identical edge-difference multiplicities. This canonical bijection proves the result.
 \end{proof}
-%\begin{remark}[Relation with classical Cayley digraphs]\label{rem:cayley-framework}
-%Proposition~4.1 reinterprets standard Hamiltonian paths in $\operatorname{Cay}(\mathbb{Z}_n, \mathbb{Z}_n \setminus \{0\})$ (see, e.g., \cite{CurranGallian1996}) through our directed-difference framework. The novelty of our approach lies not in the underlying digraph structure itself, but in using the directed difference-multiplicity vector $\mathbf{M}_\pi$ to organize these paths into exact inventory fibers $D_n(\mathbf{m})$.
-%\end{remark}
 \begin{remark}
 While Hamiltonian paths in Cayley digraphs are classical \cite{CurranGallian1996}, Proposition~\ref{Cay} translates our directed cyclic Latin Eulerian data into graph-theoretic language. Crucially, the fiber count $D_n(\mathbf{m})$ retains the orientation distinction between $\delta$ and $n-\delta$ before any subsequent projection onto undirected edge-length multisets.
 \end{remark}
@@ -390,9 +370,6 @@ The image of the support $\supp(D_n) := \{\bm{m} : D_n(\bm{m}) > 0\}$ under the 
 \begin{proof}
 Every directed Hamiltonian path naturally yields an undirected one by forgetting its orientation. Conversely, assigning an arbitrary traversal direction to any undirected Hamiltonian path produces a directed inventory whose projection $\rho$ perfectly recovers the original undirected multiset.
 \end{proof}
-%\begin{remark}[Relation with the Buratti--Horak--Rosa problem]\label{rem:bhr-relation}
-%The folding map $\rho(\mathbf{m})_r = m_r + m_{n-r}$ forgets step orientation, projecting our directed inventory model onto the classical prescribed-edge-length Hamiltonian path problem within the Buratti--Horak--Rosa (BHR) framework \cite{HorakRosa2009} (see also \cite{McKayPeters2022} and OEIS~A352568). Consequently, $D_n(\mathbf{m})$ serves as a fine directed refinement of the standard undirected profile data.
-%\end{remark}
 As formalized in Proposition~\ref{BHR}, the folding map $\rho$ strips away step orientation, projecting our directed inventory model onto the classical Buratti--Horak--Rosa (BHR) prescribed-edge-length framework \cite{HorakRosa2009, PasottiPellegrini2014, OllisPasottiPellegriniSchmitt2021, McKayPeters2022}. Under this projection, the cardinality of the image $|\rho(\operatorname{supp} D_n)|$ corresponds to \href{https://oeis.org/A352568}{OEIS~A352568}, which records undirected realizable profiles up to $n = 37$ and verifies the BHR conjecture in this range, as established by McKay and Peters \cite[Theorem~2]{McKayPeters2022}.
 
 The essential value of $D_n$ lies in its orientation sensitivity: by keeping opposite step directions ($\delta$ and $n-\delta$) distinct, it provides a fine-grained refinement of the classical BHR space. To quantify the footprint of this directed model, we define its support size:
@@ -441,9 +418,6 @@ Factoring out the free translation action (dividing by $2r$) isolates the fundam
 \end{remark}
  
 Recent work by Baker and Feaver \cite{BakerFeaver2026} provides efficient algorithms for enumerating $\mathbb{Z}_n$ permutations with distinct partial sums, offering a state-of-the-art computational benchmark for these sequences and highlighting ongoing vitality in this classical domain.
-%    \begin{remark}
-%The classical Buratti--Horak--Rosa (BHR) problem conjectures that an undirected edge-length multiset is realizable as a Hamiltonian path if and only if it satisfies the divisor bounds $\sum_{q \mid r} t_r \le n-q$. Our inventory $D_n(\bm{m})$ strictly refines this framework by distinguishing edge orientations ($\delta$ vs. $n-\delta$) and enumerating exact realizations rather than merely proving existence. Under the folding projection $\rho$, the support of $D_n$ maps precisely onto the valid BHR multisets—a topological condition computationally verified through $n=37$ \cite{HorakRosa2009, PasottiPellegrini2014, OllisPasottiPellegriniSchmitt2021, McKayPeters2022} and cataloged in \href{https://oeis.org/A352568}{OEIS~A352568}.
-%\end{remark}
 The multivariate cyclic Latin Eulerian polynomial can be constructed directly from directed path transitions. For a sequence step from $a$ to $a+\delta$, the product of the column variables where an ascent occurs is given by the monomial weight
 \begin{equation*}
     W_{a,\delta}(\bm{x}) := \prod_{r=0}^{n-\delta-1} x_{[-a+r]_n}.
@@ -466,18 +440,6 @@ Let $a=\pi_j$ and $\delta=\delta_j$. Column $c$ has an ascent between rows $j$ a
 
 Because it tracks exact column indices, $F_n^c(\bm{x})$ serves as a strictly finer, spatially-aware refinement of our earlier models. Evaluating $x_i = x$ for all $i$ strips away this placement data and perfectly recovers the univariate total-ascent polynomial $T_n^c(x)$.
 The inventory vectors also suggest a directed analogue of the edge-length polytopes studied in the circulant TSP literature; a systematic polyhedral study is left for future work \cite{Gutekunst2025}.
-%
-%To study the global structure of our inventory vectors, we define the \emph{directed cyclic inventory polytope} as the convex hull of all path inventories:
-%\begin{equation}
-%    \mathcal{P}_n^{\to} := \operatorname{conv}\{\bm{M}_\pi : \pi \in S_n\} \subset \mathbb{R}^{n-1}.
-%\end{equation}
-%A linear cost vector $\mathbf{c} = (c_1, \dots, c_{n-1})$ assigns a cost $\operatorname{cost}_{\mathbf{c}}(\pi) = \sum c_\delta M_\pi(\delta)$ to each Hamiltonian path, reducing optimization over directed cycle differences to linear programming over $\mathcal{P}_n^{\to}$. 
-%
-%In the ordinary circulant TSP (Traveling Salesperson Problem), costs depend only on undirected edge lengths, satisfying the symmetry condition $c_\delta = c_{n-\delta}$. Such cost functions descend naturally through our folding projection $\rho$. While \cite{Gutekunst2025} investigates the undirected edge-length polytope of the circulant TSP and its factorization-dependent geometry, our directed polytope $\mathcal{P}_n^{\to}$ retains finer orientation data. The relationship is governed by the projection map:
-%\begin{equation}
-%    \mathcal{P}_n^{\to} \xrightarrow{\rho} \mathcal{P}_n^{\mathrm{und}},
-%\end{equation}
-%where $\mathcal{P}_n^{\mathrm{und}}$ is the classical undirected circulant TSP polytope. Consequently, our inventory function $D_n$ is not merely a discrete counting sequence; it serves as the integer-point distribution generating a rich, orientation-sensitive inventory polytope.
 \section{Exact enumeration of directed inventories}\label{sec:exact}
 We now solve $D_n(\mathbf m)$ exactly at the two simplest non-trivial profiles.
 \begin{theorem}\label{thm:single-delta}
@@ -786,9 +748,6 @@ with $E(n,j,a,b)$ given explicitly by Theorem~\ref{thm:E-explicit}; in particula
 \begin{proof}
 The first identity restates $T_n^c(m)=\#\{\pi:\Sigma(L_\pi)=m\}$ via Theorem~\ref{thm:reduction} and Definition~\ref{def:E}, decomposing the count by the value of $\mathrm{asc}(\pi)=j$. The range restriction $n-1\le m\le(n-1)^2$ is~\cite[Thm.~4.4]{LEN}'s bound on $\Sigma(L)$, valid for every Latin square $L$ and so in particular for every $L_\pi$. The final identity holds since $\{T_n^c(m)\}_m$ partitions $S_n$ by the value of $\Sigma(L_\pi)$, so the total is $|S_n|=n!$; equivalently, it is the $x=1$ specialization of $T_n^c(x)=\sum_\pi x^{\Sigma(L_\pi)}$.
 \end{proof}
-%\begin{remark}[What is inherited and what is new]\label{rem:inherited-and-new}
-%While endpoint-refined Eulerian statistics are classical—with Conger~\cite{Conger2010} establishing the foundational one-endpoint framework—their application to cyclic Latin Eulerian enumeration is new. By leveraging the identity $\Sigma(L_\pi) = n\operatorname{asc}(\pi) + \pi(1) - \pi(n)$, we express the cyclic distribution $T_n^c(m)$ as a sum of two-endpoint Eulerian quantities. Thus, the novelty of this section lies in this cyclic specialization rather than the underlying theory of refined Eulerian numbers.
-%\end{remark}
 
 \section{The column-ascent vector}\label{sec:vector}
 
@@ -901,147 +860,12 @@ $n$ & $\bigl(T_n^c(n-1),\ldots,T_n^c((n-1)^2)\bigr)$\\
 \bottomrule
 \end{longtable}
 \normalsize
-%%%%%%%%%%%%%%%%%%%%%%
-%\begin{longtable}{c|c|r|r}
-%\caption{Complete list of nonzero directed cyclic difference profiles
-%$D_6(\mathbf m)$.}
-%\label{tab:D6-complete}\\
-%\toprule
-%$m=\Sigma(L_\pi)$
-%&
-%$\mathbf m=(M_\pi(1),M_\pi(2),M_\pi(3),M_\pi(4),M_\pi(5))$
-%&
-%$D_6(\mathbf m)$
-%&
-%$D_6(\mathbf m)/6$
-%\\
-%\midrule
-%\endfirsthead
-%
-%\multicolumn{4}{c}%
-%{{\tablename\ \thetable{} -- continued from previous page}}\\
-%\toprule
-%$m$
-%&
-%$\mathbf m$
-%&
-%$D_6(\mathbf m)$
-%&
-%$D_6(\mathbf m)/6$
-%\\
-%\midrule
-%\endhead
-%
-%\midrule
-%\multicolumn{4}{r}{{Continued on next page}}\\
-%\endfoot
-%
-%\bottomrule
-%\endlastfoot
-%
-%5  & $(0,0,0,0,5)$ & 6  & 1 \\
-%
-%7  & $(0,0,0,2,3)$ & 6  & 1 \\
-%
-%8  & $(0,0,1,1,3)$ & 12 & 2 \\
-%
-%9  & $(0,0,0,4,1)$ & 6  & 1 \\
-%9  & $(0,0,2,0,3)$ & 6  & 1 \\
-%9  & $(0,1,0,1,3)$ & 12 & 2 \\
-%
-%10 & $(0,0,1,3,1)$ & 24 & 4 \\
-%10 & $(0,1,1,0,3)$ & 12 & 2 \\
-%10 & $(1,0,0,1,3)$ & 12 & 2 \\
-%
-%11 & $(0,0,1,4,0)$ & 6  & 1 \\
-%11 & $(0,0,3,0,2)$ & 6  & 1 \\
-%11 & $(0,1,1,1,2)$ & 36 & 6 \\
-%11 & $(1,0,0,2,2)$ & 18 & 3 \\
-%
-%13 & $(0,0,3,2,0)$ & 6  & 1 \\
-%13 & $(0,1,2,1,1)$ & 12 & 2 \\
-%13 & $(0,2,0,2,1)$ & 12 & 2 \\
-%13 & $(0,2,1,0,2)$ & 6  & 1 \\
-%13 & $(1,0,0,4,0)$ & 6  & 1 \\
-%13 & $(1,0,1,2,1)$ & 12 & 2 \\
-%13 & $(1,0,2,0,2)$ & 12 & 2 \\
-%
-%14 & $(0,1,2,2,0)$ & 12 & 2 \\
-%14 & $(0,1,3,0,1)$ & 12 & 2 \\
-%14 & $(0,3,0,0,2)$ & 12 & 2 \\
-%14 & $(1,0,2,1,1)$ & 12 & 2 \\
-%14 & $(1,1,0,2,1)$ & 24 & 4 \\
-%14 & $(1,1,1,0,2)$ & 12 & 2 \\
-%
-%15 & $(0,2,1,2,0)$ & 12 & 2 \\
-%15 & $(0,2,2,0,1)$ & 18 & 3 \\
-%15 & $(1,0,2,2,0)$ & 18 & 3 \\
-%15 & $(1,1,1,1,1)$ & 24 & 4 \\
-%15 & $(1,2,0,0,2)$ & 6  & 1 \\
-%15 & $(2,0,0,2,1)$ & 6  & 1 \\
-%15 & $(2,0,1,0,2)$ & 12 & 2 \\
-%
-%16 & $(0,2,2,1,0)$ & 12 & 2 \\
-%16 & $(1,0,3,1,0)$ & 12 & 2 \\
-%16 & $(1,1,2,0,1)$ & 12 & 2 \\
-%16 & $(1,2,0,1,1)$ & 24 & 4 \\
-%16 & $(2,0,0,3,0)$ & 12 & 2 \\
-%16 & $(2,0,1,1,1)$ & 12 & 2 \\
-%
-%17 & $(0,2,3,0,0)$ & 6  & 1 \\
-%17 & $(0,4,0,0,1)$ & 6  & 1 \\
-%17 & $(1,1,2,1,0)$ & 12 & 2 \\
-%17 & $(1,2,0,2,0)$ & 12 & 2 \\
-%17 & $(1,2,1,0,1)$ & 12 & 2 \\
-%17 & $(2,0,1,2,0)$ & 6  & 1 \\
-%17 & $(2,0,2,0,1)$ & 12 & 2 \\
-%
-%19 & $(0,4,1,0,0)$ & 6  & 1 \\
-%19 & $(2,0,3,0,0)$ & 6  & 1 \\
-%19 & $(2,1,1,1,0)$ & 36 & 6 \\
-%19 & $(2,2,0,0,1)$ & 18 & 3 \\
-%
-%20 & $(1,3,1,0,0)$ & 24 & 4 \\
-%20 & $(3,0,1,1,0)$ & 12 & 2 \\
-%20 & $(3,1,0,0,1)$ & 12 & 2 \\
-%
-%21 & $(1,4,0,0,0)$ & 6  & 1 \\
-%21 & $(3,0,2,0,0)$ & 6  & 1 \\
-%21 & $(3,1,0,1,0)$ & 12 & 2 \\
-%
-%22 & $(3,1,1,0,0)$ & 12 & 2 \\
-%
-%23 & $(3,2,0,0,0)$ & 6  & 1 \\
-%
-%25 & $(5,0,0,0,0)$ & 6  & 1 \\
-%
-%\end{longtable}
-%\begin{remark}
-%For $n=6$ there are exactly $59$ nonzero directed cyclic difference
-%profiles $\mathbf m$.  The table gives every such profile together with
-%its multiplicity $D_6(\mathbf m)$.  In accordance with the translation
-%symmetry proved above, every value $D_6(\mathbf m)$ is divisible by $6$.
-%Moreover,
-%\[
-%\sum_{\mathbf m}D_6(\mathbf m)=6!=720.
-%\]
-%Grouping the profiles according to
-%\[
-%m
-%=
-%30-\sum_{\delta=1}^{5}\delta\,m_\delta
-%\]
-%recovers the cyclic total-ascent distribution
-%$T_6^c(m)$.
-%\end{remark}
 
-%%%%%%%%%%%%%%%
 The zeros in the rows are the multiples of $n$, and the entries next to them are $n$ times Eulerian numbers of order $n-2$ (Corollary~\ref{cor:T-single}). The programs and the complete data, including the inventory on all balanced profiles for $5\le n\le12$, are available at \cite{Code}. All cyclic data in this section were generated by exhaustive enumeration of the $n!$ permutations of $\mathbb{Z}_n$, verified by the consistency identities
 \[
 \sum_m T_n^c(m) = \sum_{\mathbf{m}} D_n(\mathbf{m}) = n!.
 \]
 For the full Latin-square distribution $T_n(m)$, exact enumeration extends through $n=6$, successfully recovering the known total $L_6 = 812{,}851{,}200$.
-
 
 \begin{table}[htbp]\centering\small
 \caption{All nonzero directed cyclic difference profiles
@@ -1110,19 +934,6 @@ cyclic total-ascent value \(m\).}
 25 & 1 & 6\\
 \end{tabular}
 \end{table}
-%
-%\begin{remark}
-%The table for \(D_5(\mathbf m)\) is complete: there are \(R_5=16\) nonzero
-%profiles.  For \(n=6\) there are \(59\) nonzero profiles; Table~\ref{tab:D6-grouped}
-%records all of them after aggregation by the linear statistic
-%\[
-%\sum_{\delta=1}^{5}\delta m_\delta
-%=
-%30-m.
-%\]
-%The complete \(D_6(\mathbf m)\) list is supplied in the accompanying
-%machine-readable data file.
-%\end{remark}
 
 \section{Concluding remarks}\label{sec:conclusion}
 By shifting focus from $\mathcal{L}_n$ to the row-reorderings $L_\pi$ with $\pi \in S_n$, cyclic Latin Eulerian numbers yield an arithmetically rich yet tractable framework. We established exact fiber counts for dominant step profiles via coprimality criteria (Theorem~\ref{thm:two-value}) while quantifying their divergence from the full Latin array. For the total-ascent statistic $T_n^c$, Theorem~\ref{thm:reduction} reduces the problem to ordinary ascents and boundary endpoints, leading to an explicit inclusion--exclusion formula (Theorem~\ref{thm:E-explicit}). The column-ascent vector is always an arc vector, and this determines all cyclic Latin Eulerian numbers and their symmetry group (Theorem~\ref{thm:k-explicit} and Corollary~\ref{cor:dihedral}). On the directed side, the balanced profiles of Section~\ref{sec:balanced}, whose undirected shadow is a terrace, form a family in which the endpoint congruence appears to be the only obstruction apart from the two exceptional orders $n=6,7$ (Conjecture~\ref{conj:balanced}); proving this, and finding $D_n$ on these profiles, are the most natural next steps.
