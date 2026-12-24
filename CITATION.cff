@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code and data for: Cyclic Latin Eulerian Numbers"
+authors:
+  - family-names: Mirzavaziri
+    given-names: Madjid
+    affiliation: "Ferdowsi University of Mashhad"
+  - family-names: Yaqubi
+    given-names: Daniel
+    affiliation: "University of Torbat-e Jam"
+version: "1.0.0"
+license: MIT
+url: "https://arxiv.org/abs/2609.28808"
+repository-code: "https://github.com/mirzavaziri/cyclic-latin-eulerian"

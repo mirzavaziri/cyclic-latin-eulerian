@@ -1,0 +1,14 @@
+{
+  "title": "Code and data for: Cyclic Latin Eulerian Numbers",
+  "upload_type": "software",
+  "description": "Verification code and data accompanying the paper by Madjid Mirzavaziri and Daniel Yaqubi on Latin Eulerian numbers restricted to the row-reorderings of the cyclic Latin square. The programs check the structure of the column-ascent vector and the resulting explicit formula, the dihedral symmetry group of the array, the endpoint-refined Eulerian formulas, and the exact values of the directed difference inventory at single- and two-value profiles. The data contain the support sizes of the inventory, the total-ascent distribution, and the inventory on all balanced profiles, for n up to 12.",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "University of Torbat-e Jam"}
+  ],
+  "license": "MIT",
+  "keywords": ["Latin squares", "Eulerian numbers", "cyclic Latin square", "Hamiltonian paths", "Cayley graphs", "terraces", "Buratti-Horak-Rosa conjecture"],
+  "related_identifiers": [
+    {"identifier": "arXiv:2609.28808", "relation": "isSupplementTo", "resource_type": "publication-preprint"}
+  ]
+}
