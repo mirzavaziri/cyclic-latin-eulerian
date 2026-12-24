@@ -544,7 +544,7 @@ Let $a\in\{1,\dots,n-1\}$ with $d:=\gcd(a,n)\ge2$, let $n'=n/d$, and let $b\in\{
 \begin{proof}
 Suppose that $\hat D_n(\hat{\mathbf m})>0$. The steps of a closed walk add up to $0$, so $(n-d)a+db\equiv d(b-a)\equiv0\pmod n$, that is, $b\equiv a\pmod{n'}$. Steps $a$ do not change the residue modulo $d$, and steps $b$ change it by $b$. Since all residues modulo $d$ are visited, $\gcd(b,d)=1$. These conditions are therefore necessary. Let $g=\gcd(d,n')$. Then $g\mid d\mid a$, and $g\mid n'\mid b-a$. So $g$ divides $b$ and $d$, and $g=1$. This proves (a).
 
-Now let $\gcd(d,n')=1$, $\gcd(b,d)=1$ and $b\equiv a\pmod{n'}$. Consider a closed walk $x_0,x_1,\dots,x_n=x_0$ with $n-d$ steps $a$ and $d$ steps $b$, with indices read modulo $n$. Modulo $n'$ every step equals $a$, and $a$ is a unit modulo $n'$, because $\gcd(a,n)=d$ is prime to $n'$. Hence $x_t\equiv x_{t'}\pmod{n'}$ if and only if $t\equiv t'\pmod{n'}$. Let $c_t$ be the number of steps $b$ among the $n'$ steps from $x_t$ to $x_{t+n'}$.
+{\emergencystretch=2em Now let $\gcd(d,n')=1$, $\gcd(b,d)=1$ and $b\equiv a\pmod{n'}$. Consider a closed walk $x_0,x_1,\dots,x_n=x_0$ with $n-d$ steps $a$ and $d$ steps $b$, and read the indices modulo $n$. Modulo $n'$ every step equals $a$, and $a$ is a unit modulo $n'$, because $\gcd(a,n)=d$ is prime to $n'$. Hence the congruence $x_t\equiv x_{t'}\pmod{n'}$ holds if and only if $t\equiv t'\pmod{n'}$. Let $c_t$ be the number of steps $b$ among the $n'$ steps from $x_t$ to $x_{t+n'}$.\par}
 
 If the walk is a Hamiltonian cycle, then $x_t\ne x_{t+n'}$. These elements agree modulo $n'$, so they differ modulo $d$, and $c_t\ge1$ for all $t$. Moreover
 \[
@@ -563,7 +563,7 @@ In contrast to Theorem~\ref{thm:two-value}, the cyclic two-value case has a clos
 
 \section{Balanced profiles and sequencings}\label{sec:balanced}
 
-The all-ones profile of Theorem~\ref{BHR1} is the first member of a family of profiles that comes straight from the theory of sequencings. Its undirected shadow is the list in which every chord length occurs exactly twice (the diameter once, when $n$ is even), and a Hamiltonian path of $\mathbb{Z}_n$ with this list is precisely a terrace of $\mathbb{Z}_n$ in the sense of \cite[Section~3.4]{Ollis2025}. Terraces exist for every $n$ \cite[Theorem~28]{Ollis2025}, so the undirected question is settled. The directed question is not: a terrace fixes one orientation of every chord, while the inventory $D_n$ sees all of them. This section studies which orientations occur.
+The all-ones profile of Theorem~\ref{BHR1} is the first member of a family of profiles that comes straight from the theory of sequencings. Its undirected shadow is the list in which every chord length occurs exactly twice (the diameter once, when $n$ is even), and a Hamiltonian path of $\mathbb{Z}_n$ with this list is precisely a terrace of $\mathbb{Z}_n$ in the sense of \cite[Section~3.4]{Ollis2025}. Terraces exist for every $n$ \cite[Theorem~28]{Ollis2025} (see \cite{Ollis2005} for terraces of abelian groups in general), so the undirected question is settled. The directed question is not: a terrace fixes one orientation of every chord, while the inventory $D_n$ sees all of them. This section studies which orientations occur.
 
 Put $h=\lfloor (n-1)/2\rfloor$. Call a composition $\mathbf m$ of $n-1$ \emph{balanced} if $m_\delta+m_{n-\delta}=2$ for $1\le\delta<n/2$, and $m_{n/2}=1$ when $n$ is even; write $\mathcal B_n$ for the set of balanced compositions. For $\boldsymbol\varepsilon\in\{-1,0,1\}^h$ let $\mathbf m(\boldsymbol\varepsilon)$ be given by
 \[
@@ -1144,12 +1144,6 @@ S.~J. Curran and J.~A. Gallian,
 \newblock Discrete Mathematics \textbf{156} (1996), 1--18.
 \newblock DOI: \url{https://doi.org/10.1016/0012-365X(95)00072-5}.
 
-\bibitem{Gilbert1965}
-E.~N. Gilbert,
-\newblock \emph{Latin squares which contain no repeated digrams},
-\newblock SIAM Review \textbf{7} (1965), 189--198.
-\newblock DOI: \url{https://doi.org/10.1137/1007035}.
-
 \bibitem{Gordon1961}
 B.~Gordon,
 \newblock \emph{Sequences in groups with distinct partial products},
@@ -1168,34 +1162,17 @@ P.~Horak and A.~Rosa,
 \newblock Electronic Journal of Combinatorics \textbf{16} (2009), R20.
 \newblock DOI: \url{https://doi.org/10.37236/109}.
 
-\bibitem{McKayMeynertMyrvold2007}
-B.~D. McKay, A.~Meynert, and W.~Myrvold,
-\newblock \emph{Small Latin squares, quasigroups and loops},
-\newblock Journal of Combinatorial Designs \textbf{15} (2007), 98--119.
-\newblock DOI: \url{https://doi.org/10.1002/jcd.20105}.
-
 \bibitem{McKayPeters2022}
 B.~D. McKay and T.~Peters,
 \newblock \emph{Paths through equally spaced points on a circle},
 \newblock Journal of Integer Sequences \textbf{25} (2022), Article 22.7.4.
 \newblock \url{https://cs.uwaterloo.ca/journals/JIS/VOL25/McKay/mckay2.html}.
 
-\bibitem{McKayWanless2005}
-B.~D. McKay and I.~M. Wanless,
-\newblock \emph{On the number of Latin squares},
-\newblock Annals of Combinatorics \textbf{9} (2005), 335--344.
-\newblock DOI: \url{https://doi.org/10.1007/s00026-005-0261-7}.
-
-\bibitem{OEIS}
-OEIS Foundation Inc.,
-\newblock \emph{The On-Line Encyclopedia of Integer Sequences},
-\newblock available at \url{https://oeis.org}.
-
-\bibitem{Ollis2002}
+\bibitem{Ollis2005}
 M.~A. Ollis,
 \newblock \emph{On terraces for abelian groups},
-\newblock Discrete Mathematics \textbf{249} (2002), 161--168.
-\newblock DOI: \url{https://doi.org/10.1016/S0012-365X(01)00234-9}.
+\newblock Discrete Mathematics \textbf{305} (2005), 250--263.
+\newblock DOI: \url{https://doi.org/10.1016/j.disc.2005.07.007}.
 
 \bibitem{Ollis2025}
 M.~A. Ollis,
@@ -1214,28 +1191,6 @@ A.~Pasotti and M.~A. Pellegrini,
 \newblock \emph{On the Buratti--Horak--Rosa conjecture about Hamiltonian paths in complete graphs},
 \newblock Electronic Journal of Combinatorics \textbf{21} (2014), P2.30.
 \newblock DOI: \url{https://doi.org/10.37236/3879}.
-
-\bibitem{Riordan1958}
-J.~Riordan,
-\newblock \emph{An Introduction to Combinatorial Analysis},
-\newblock Wiley, New York, 1958.
-
-\bibitem{Stanley2012}
-R.~P. Stanley,
-\newblock \emph{Enumerative Combinatorics, Volume 1}, 2nd ed.,
-\newblock Cambridge University Press, Cambridge, 2012.
-
-\bibitem{Stones2010}
-D.~S. Stones,
-\newblock \emph{The many formulae for the number of Latin rectangles},
-\newblock Electronic Journal of Combinatorics \textbf{17} (2010), A1.
-\newblock DOI: \url{https://doi.org/10.37236/487}.
-
-\bibitem{StonesLinLiuWang2016}
-R.~J. Stones, S.~Lin, X.~Liu, and G.~Wang,
-\newblock \emph{On computing the number of Latin rectangles},
-\newblock Graphs and Combinatorics \textbf{32} (2016), 1187--1202.
-\newblock DOI: \url{https://doi.org/10.1007/s00373-015-1643-1}.
 
 \bibitem{Code}
 M.~Mirzavaziri and D.~Yaqubi,
