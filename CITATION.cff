@@ -12,3 +12,4 @@ version: "1.0.0"
 license: MIT
 url: "https://arxiv.org/abs/2609.28808"
 repository-code: "https://github.com/mirzavaziri/cyclic-latin-eulerian"
+doi: "10.5281/zenodo.25598431"

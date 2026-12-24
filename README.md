@@ -3,6 +3,8 @@
 Verification code and data for the paper *Cyclic Latin Eulerian Numbers* by **Madjid Mirzavaziri** and
 **Daniel Yaqubi** ([arXiv:2609.28808](https://arxiv.org/abs/2609.28808)).
 
+Archived version: [doi:10.5281/zenodo.25598431](https://doi.org/10.5281/zenodo.25598431).
+
 For a permutation `pi` of `{0,...,n-1}`, `L_pi(i,c) = (pi_i + c) mod n` is a row-reordering of the cyclic
 Latin square. The paper determines the vector of column ascents of `L_pi`, and with it all cyclic Latin
 Eulerian numbers, and studies the inventory `D_n(m)`: the number of `pi` whose successive differences
